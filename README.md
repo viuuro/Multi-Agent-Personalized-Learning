@@ -458,7 +458,7 @@ KNOWLEDGE_MYSQL_FULLTEXT_ENABLED=true
     "learningPace": 5,
     "interestAreas": ["编程", "软件工程"],
     "shortTermGoal": "成为全栈开发工程师",
-    "createdAt": "2024-01-01T12:00:00"
+    "updatedAt": "2024-01-01T12:00:00"
   }
 }
 ```
